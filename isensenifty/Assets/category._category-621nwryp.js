@@ -1,0 +1,1 @@
+import{a as s,j as e}from"./index-BZIlwZfu.js";import{B as r}from"./blog-posts-CxOkjZZi.js";function m(){const{category:o,posts:t}=s.useLoaderData();return e.jsx(r,{title:o,posts:t})}export{m as component};
